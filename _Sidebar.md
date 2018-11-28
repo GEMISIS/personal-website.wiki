@@ -3,5 +3,6 @@
   * [Base Setup](https://github.com/GEMISIS/personal-website/wiki#Base-Setup)
     * [Static Deployment](https://github.com/GEMISIS/personal-website/wiki/Static-Deployment)
     * [Dynamic Deployment](https://github.com/GEMISIS/personal-website/wiki/Dynamic-Deployment)
+  * [Customizations](https://github.com/GEMISIS/personal-website/wiki#Customizations)
 * [About](https://github.com/GEMISIS/personal-website/wiki#About)
 * [FAQ](https://github.com/GEMISIS/personal-website/wiki#FAQ)
