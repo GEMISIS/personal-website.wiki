@@ -6,6 +6,7 @@ This is the repository for my personal website. It's designed to be pretty stati
 **Note that the email provided in the configuration is an anti-spam email! Do not try to send emails to it.**
 
 # Setup
+There are two parts to setting up the project: The base setup, and the deployment. First, follow the steps to do the base setup, then select either the [Static Deployment](https://github.com/GEMISIS/personal-website/wiki/Static-Deployment) or the [Dynamic Deployment](https://github.com/GEMISIS/personal-website/wiki/Dynamic-Deployment) depending on which you want.
 ## Base Setup
 You will need to do these steps, no matter which setup type you use!
 
