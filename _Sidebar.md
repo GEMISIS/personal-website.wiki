@@ -9,4 +9,4 @@
   * [Projects Page](https://github.com/GEMISIS/personal-website/wiki#Projects-Customizations)
   * [Experience Page](https://github.com/GEMISIS/personal-website/wiki#Experience-Customizations)
   * [Contact Page](https://github.com/GEMISIS/personal-website/wiki#Contact-Customizations)
-* [FAQ](https://github.com/GEMISIS/personal-website/wiki#FAQ)
+* [FAQ](https://github.com/GEMISIS/personal-website/wiki/FAQ)
