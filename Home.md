@@ -5,6 +5,20 @@ This is the repository for my personal website. It's designed to be pretty stati
 
 **Note that the email provided in the configuration is an anti-spam email! Do not try to send emails to it.**
 
+# Setup
+## Base Setup
+You will need to do these steps, no matter which setup type you use!
+
+1. Fork the project for yourself. You can keep the repository private and still deploy it!
+2. Modify all of the [JSON configuration files in the config folder](https://github.com/GEMISIS/personal-website/tree/master/configs) to your desired settings. 
+3. If you decide to use a purely static site, ensure that you have provided a [valid email for the **user\_email** variable](https://github.com/GEMISIS/personal-website/blob/master/configs/config.json#L3) and have said [whether you are using **formspree\_gold**](https://github.com/GEMISIS/personal-website/blob/master/configs/config.json#L4). Otherwise fill out the dynamic variables.
+
+**Note that if you are using Formspree Gold, you will need to supply a Google Recaptcha key as well!**
+
+After doing the base setup and configuring the project for yourself, you will need to then choose which type of deployment you wish to do:
+* [Static Deployment](https://github.com/GEMISIS/personal-website/wiki/Static-Deployment)
+* [Dynamic Deployment](https://github.com/GEMISIS/personal-website/wiki/Dynamic-Deployment)
+
 # FAQ
 ## Who should use this?
 Anyone who wants a custom website and doesn't want to deal with the hassle of choosing a design. This website is designed to maximize usability and customization at the same time.
