@@ -1,0 +1,1 @@
+Welcome to the wiki for my personal website! This wiki covers how you can deploy your own version of this website, customized for you!
