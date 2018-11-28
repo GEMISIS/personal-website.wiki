@@ -42,3 +42,4 @@ So far, the website has been tested and verified in the following web browsers:
 * Safari (Mac, iOS)
 * Microsoft Edge (Windows)
 * Internet Explorer 11 (Windows)
+**Please note that any custom code that you add is not guaranteed to work in any of these browsers!**
