@@ -33,3 +33,12 @@ You can customize the majority of text on any given page, as well as all of the 
 All of this is provided for free as-is. The goal of this was to provide a highly flexible yet simple website design that looks nice and works well that can be deployed cheaply. All I ask is that you keep the link to this project on your page so others can easily find it.
 ## Do you track any information about my website?
 **No!** None of the information you enter into your site is tracked through this, nor do I track where and how it is used! I do provide the ability to add Google Analytics to your website, **but this is for you to use, not me**.
+## Is this website mobile friendly?
+Yes! The website is designed to work across many web browsers and devices!
+## What web browsers does this work in?
+So far, the website has been tested and verified in the following web browsers:
+* Google Chrome (Windows, Mac, iOS, Android, and Linux)
+* Mozilla Firefox (Windows, Mac, Android, Linux)
+* Safari (Mac, iOS)
+* Microsoft Edge (Windows)
+* Internet Explorer 11 (Windows)
