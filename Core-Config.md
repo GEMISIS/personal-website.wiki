@@ -43,7 +43,13 @@ This configuration contains several required parameters, however, you can option
 * **Type**: HTML
 * **Default Value**: Empty
 * **Required**: Yes
-* **Description**: A brief bio about yourself. Can use HTML to easily add links and other fancy things to the bio.
+* **Description**: A small biography about yourself. Can use HTML to easily add links and other fancy things to the bio. Used on the Contact Page.
+
+## user_bio_brief
+* **Type**: HTML
+* **Default Value**: Empty
+* **Required**: Yes
+* **Description**: A very brief biography about yourself. Can use HTML to easily add links and other fancy things to the bio. Used on the Home Page for SEO purposes.
 
 ## description
 * **Type**: String
