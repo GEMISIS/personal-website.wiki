@@ -1,5 +1,4 @@
 * [Home](https://github.com/GEMISIS/personal-website/wiki)
-* [About](https://github.com/GEMISIS/personal-website/wiki#About)
 * [Setup](https://github.com/GEMISIS/personal-website/wiki#Setup)
   * [Base Setup](https://github.com/GEMISIS/personal-website/wiki#Base-Setup)
     * [Static Deployment](https://github.com/GEMISIS/personal-website/wiki/Static-Deployment)
@@ -10,3 +9,4 @@
   * [Projects Config](https://github.com/GEMISIS/personal-website/wiki/Projects-Config)
   * [Experience Config](https://github.com/GEMISIS/personal-website/wiki/Experience-Config)
 * [FAQ](https://github.com/GEMISIS/personal-website/wiki/FAQ)
+* [About](https://github.com/GEMISIS/personal-website/wiki#About)
