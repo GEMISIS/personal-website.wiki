@@ -113,6 +113,13 @@ The social media object contains various properties used to display your social 
 * **Required**: Yes
 * **Description**: The link to your social media page for this object.
 
+# Supported Formats
+## RSS Feeds Default Images
+RSS feeds are supported for any RSS feeds, but this project checks for the following domains, and adds nicer default images if no cover image is provided for a feed item:
+- Medium.com
+- Blogspot.com
+- Wordpress.com
+
 # Example Configuration
 ```json
 {
