@@ -6,7 +6,7 @@ There are two parts to setting up the project: The base setup, and the deploymen
 You will need to do these steps, no matter which setup type you use!
 
 1. Fork the project for yourself. You can keep the repository private and still deploy it!
-2. Modify all of the [JSON configuration files in the config folder](https://github.com/GEMISIS/personal-website/tree/master/configs) to your desired settings. See the different configuration files' details on the navigation panel to the right.
+2. Modify all of the [configuration files in the configs folder](https://github.com/GEMISIS/personal-website/tree/master/configs) to your desired settings (including the **sitemap.xml** file!). See the different configuration files' details on the navigation panel to the right.
 3. If you decide to use a purely static site, ensure that you have provided a [valid email for the **user\_email** variable](https://github.com/GEMISIS/personal-website/blob/master/configs/config.json#L3) and have said [whether you are using **formspree\_gold**](https://github.com/GEMISIS/personal-website/blob/master/configs/config.json#L4). Otherwise fill out the dynamic variables.
 
 **Note that if you are using Formspree Gold, you will need to supply a Google Recaptcha key as well!**
