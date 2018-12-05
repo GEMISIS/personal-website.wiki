@@ -7,7 +7,7 @@ It depends on how you deploy it. If you deploy it through [GitHub Pages](https:/
 # How much customization can I add?
 You can customize the majority of text on any given page, as well as all of the social media icons, links, etc. You can even customize the color scheme by providing your own [Bootstrap Theme](https://pikock.github.io/bootstrap-magic/).
 # How much does this cost?
-All of this is provided for free as-is. The goal of this was to provide a highly flexible yet simple website design that looks nice and works well that can be deployed cheaply. All I ask is that you keep the link to this project on your page so others can easily find it.
+All of this is provided for free as-is. The goal of this was to provide a highly flexible yet simple website design that looks nice and works well that can be deployed cheaply. All I ask is that you keep the link to this project and my website on your Contact Page so others can easily find it.
 # Do you track any information about my website?
 **No!** None of the information you enter into your site is tracked through this, nor do I track where and how it is used! I do provide the ability to add Google Analytics to your website, **but this is for you to use, not me**.
 # Is this website mobile friendly?
