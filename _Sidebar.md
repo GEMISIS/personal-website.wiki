@@ -8,5 +8,6 @@
   * [Resumes Config](https://github.com/GEMISIS/personal-website/wiki/Resumes-Config)
   * [Projects Config](https://github.com/GEMISIS/personal-website/wiki/Projects-Config)
   * [Experience Config](https://github.com/GEMISIS/personal-website/wiki/Experience-Config)
+  * [Sitemap XML](https://github.com/GEMISIS/personal-website/wiki/Sitemap-XML)
 * [FAQ](https://github.com/GEMISIS/personal-website/wiki/FAQ)
 * [About](https://github.com/GEMISIS/personal-website/wiki#About)
