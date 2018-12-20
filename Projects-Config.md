@@ -31,7 +31,7 @@ This object contains all of the details for a given project. Many of these prope
 * **Type**: String
 * **Default Value**: Empty
 * **Required**: Yes
-* **Description**: The programming language used for this project. This will change going forward to instead be more generic. These are displayed in the top right-hand corner of the cards as abbreviated text.
+* **Description**: The programming language used for this project. This will change going forward to instead be more generic. These are displayed in the top right-hand corner of the cards as abbreviated text (maximum is 3 letters).
 ### repo_url
 * **Type**: URL
 * **Default Value**: Empty
