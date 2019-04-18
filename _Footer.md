@@ -1,1 +1,1 @@
-Copyright © 2018 [Gerald McAlister](https://www.geraldmcalister.com). All Rights Reserved.
+Copyright © 2019 [Gerald McAlister](https://www.geraldmcalister.com). All Rights Reserved.
